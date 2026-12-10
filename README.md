@@ -1,9 +1,7 @@
 # NavyaRayabarapu_AI_For_Business_Portfolio
-Applied AI for Business Learning Portfolio – Hands-On Projects
-
-Applied AI Solutions for Business and Technology
-
-Navya Rayabarapu
+Applied AI for Business Learning Portfolio – Hands-On Projects<br>
+Applied AI Solutions for Business and Technology<br>
+Navya Rayabarapu<br>
 
 **Reflection**
 Across the course modules, I learned how machine learning projects move from preparing data to training models and evaluating their results. I explored classification, support vector machines, decision trees, dimensionality reduction, artificial neural networks, and natural language processing. The projects showed me that choosing a model is only one part of the work: data quality, appropriate evaluation measures, and understanding a model’s limitations also matter.
